@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SWE_bt_tinh_thue/1.0.0": {
+        "runtime": {
+          "SWE_bt_tinh_thue.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SWE_bt_tinh_thue/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

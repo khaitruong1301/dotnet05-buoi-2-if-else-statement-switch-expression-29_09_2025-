@@ -1,0 +1,14 @@
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/bin/Debug/net9.0/buoi2_demo_boolean
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/bin/Debug/net9.0/buoi2_demo_boolean.deps.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/bin/Debug/net9.0/buoi2_demo_boolean.runtimeconfig.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/bin/Debug/net9.0/buoi2_demo_boolean.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/bin/Debug/net9.0/buoi2_demo_boolean.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.AssemblyInfoInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.AssemblyInfo.cs
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.csproj.CoreCompileInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/refint/buoi2_demo_boolean.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/buoi2_demo_boolean.genruntimeconfig.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/buoi2_demo_boolean/obj/Debug/net9.0/ref/buoi2_demo_boolean.dll

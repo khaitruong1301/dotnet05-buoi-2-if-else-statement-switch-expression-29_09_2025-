@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "logical_operator_bt_dtb/1.0.0": {
+        "runtime": {
+          "logical_operator_bt_dtb.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "logical_operator_bt_dtb/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

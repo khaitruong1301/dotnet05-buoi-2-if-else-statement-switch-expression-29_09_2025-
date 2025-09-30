@@ -1,0 +1,14 @@
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/bin/Debug/net9.0/cau_truc_if_elesif
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/bin/Debug/net9.0/cau_truc_if_elesif.deps.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/bin/Debug/net9.0/cau_truc_if_elesif.runtimeconfig.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/bin/Debug/net9.0/cau_truc_if_elesif.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/bin/Debug/net9.0/cau_truc_if_elesif.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.AssemblyInfoInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.AssemblyInfo.cs
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.csproj.CoreCompileInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/refint/cau_truc_if_elesif.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/cau_truc_if_elesif.genruntimeconfig.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/cau_truc_if_elesif/obj/Debug/net9.0/ref/cau_truc_if_elesif.dll

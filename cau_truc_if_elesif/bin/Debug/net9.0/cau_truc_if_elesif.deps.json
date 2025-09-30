@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "cau_truc_if_elesif/1.0.0": {
+        "runtime": {
+          "cau_truc_if_elesif.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "cau_truc_if_elesif/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

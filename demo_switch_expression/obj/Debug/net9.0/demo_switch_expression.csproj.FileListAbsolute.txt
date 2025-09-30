@@ -1,0 +1,14 @@
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/bin/Debug/net9.0/demo_switch_expression
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/bin/Debug/net9.0/demo_switch_expression.deps.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/bin/Debug/net9.0/demo_switch_expression.runtimeconfig.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/bin/Debug/net9.0/demo_switch_expression.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/bin/Debug/net9.0/demo_switch_expression.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.AssemblyInfoInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.AssemblyInfo.cs
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.csproj.CoreCompileInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/refint/demo_switch_expression.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/demo_switch_expression.genruntimeconfig.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/demo_switch_expression/obj/Debug/net9.0/ref/demo_switch_expression.dll

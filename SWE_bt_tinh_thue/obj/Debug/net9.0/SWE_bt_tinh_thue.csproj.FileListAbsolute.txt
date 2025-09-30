@@ -1,0 +1,14 @@
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/bin/Debug/net9.0/SWE_bt_tinh_thue
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/bin/Debug/net9.0/SWE_bt_tinh_thue.deps.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/bin/Debug/net9.0/SWE_bt_tinh_thue.runtimeconfig.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/bin/Debug/net9.0/SWE_bt_tinh_thue.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/bin/Debug/net9.0/SWE_bt_tinh_thue.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.AssemblyInfoInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.AssemblyInfo.cs
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.csproj.CoreCompileInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/refint/SWE_bt_tinh_thue.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/SWE_bt_tinh_thue.genruntimeconfig.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/SWE_bt_tinh_thue/obj/Debug/net9.0/ref/SWE_bt_tinh_thue.dll

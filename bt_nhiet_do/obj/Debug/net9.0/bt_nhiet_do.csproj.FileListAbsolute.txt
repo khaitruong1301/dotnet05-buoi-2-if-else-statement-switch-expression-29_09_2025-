@@ -1,0 +1,14 @@
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/bin/Debug/net9.0/bt_nhiet_do
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/bin/Debug/net9.0/bt_nhiet_do.deps.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/bin/Debug/net9.0/bt_nhiet_do.runtimeconfig.json
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/bin/Debug/net9.0/bt_nhiet_do.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/bin/Debug/net9.0/bt_nhiet_do.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.AssemblyInfoInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.AssemblyInfo.cs
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.csproj.CoreCompileInputs.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/refint/bt_nhiet_do.dll
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.pdb
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/bt_nhiet_do.genruntimeconfig.cache
+/Volumes/Cybersoft/dotnet05/buoi2_cau_truc_re_nhanh/bt_nhiet_do/obj/Debug/net9.0/ref/bt_nhiet_do.dll
